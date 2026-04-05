@@ -1,0 +1,32 @@
+[project]
+name = "medguard-ai"
+version = "0.1.0"
+description = "AI-powered medicine expiry detection with OCR, PostgreSQL, and SMS alerts"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python-headless",
+    "easyocr",
+    "numpy",
+    "fastapi",
+    "uvicorn[standard]",
+    "python-dotenv",
+    "twilio",
+    "sqlalchemy",
+    "psycopg2-binary",
+    "apscheduler",
+    "streamlit",
+    "pillow",
+    "python-multipart",
+    "pydantic[email]",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

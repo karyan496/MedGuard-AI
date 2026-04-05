@@ -1,0 +1,15 @@
+opencv-python
+easyocr
+numpy
+fastapi
+uvicorn[standard]
+python-dotenv
+twilio
+sqlalchemy
+psycopg2-binary
+alembic
+apscheduler
+streamlit
+pillow
+python-multipart
+pydantic[email]
